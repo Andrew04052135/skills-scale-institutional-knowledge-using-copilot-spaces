@@ -16,7 +16,9 @@ OctoAcme uses a customer-first, iterative approach built around clear ownership,
 
 The process prioritizes customer value, shippable increments, clear ownership, data-informed choices, and learning in a psychologically safe environment. The **Project Manager (PM)** coordinates plans, schedules, risks, dependencies, and communications. The **Product Manager/Product Lead** defines outcomes, prioritizes work, aligns stakeholders, and measures success. **Developers** build and test maintainable software and contribute to design and risk identification; **QA/Testing** validates quality and acceptance criteria; and **stakeholders** provide input, alignment, and approvals.
 
-Communication uses regular team and stakeholder updates and a shared source of truth for project status. Risks and dependencies are tracked with owners and mitigation plans; blockers escalate from team triage to the PM, Product Lead, and sponsor as appropriate. Quality is supported by clear acceptance criteria and a Definition of Done, automated tests and linting in CI, security scans, peer review before merging, and manual or end-to-end smoke testing where needed.
+## Communication and quality
+
+Communication uses regular team and stakeholder updates and a shared source of truth for project status. Risks and dependencies are tracked with owners and mitigation plans; blockers escalate from team triage to the PM, Product Lead, and sponsor as appropriate. Quality is supported by clear acceptance criteria and a Definition of Done, automated tests and linting in CI, security scans, peer review before merging, and manual or end-to-end smoke testing where needed. Release readiness also includes release notes, a rollback or mitigation plan, and post-deployment verification.
 
 ## Documentation
 
